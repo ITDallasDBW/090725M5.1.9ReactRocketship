@@ -13,7 +13,7 @@ function Users() {
     console.log(data);
   }
 
-  useEffect(() => {
+  useEffect(() => { 
     fetchUser();
   }, []);
   return (
